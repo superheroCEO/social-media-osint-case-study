@@ -10,6 +10,19 @@ Using a fictional subject and simulated public-source materials, the investigati
 
 The project emphasizes evidence-based reasoning, source independence, attribution confidence, and responsible investigative practices.
 
+## Quick Navigation
+
+| Document | Purpose |
+|---|---|
+| [Case Overview](case-overview.md) | Background, objectives, scope, and source descriptions |
+| [Methodology](methodology.md) | Investigative workflow and analytical methodology |
+| [Evidence Register](evidence-register.csv) | Structured inventory of 14 evidence items |
+| [Source Assessment](source-assessment.md) | Provenance, reliability, credibility, and source independence |
+| [Attribution Analysis](attribution-analysis.md) | Competing hypotheses and evidence-weighted attribution |
+| [Evidence Relationship Map](diagrams/attribution-map.md) | Visual representation of source relationships and evidentiary limitations |
+| [Final Report](final-report.md) | Consolidated findings, confidence assessment, and conclusion |
+| [Limitations and Ethics](limitations-and-ethics.md) | Collection boundaries, ethical considerations, and limitations |
+
 ## Investigative Objectives
 
 - Assess potential relationships among three fictional social-media profiles.
@@ -33,6 +46,14 @@ The investigation follows a repeatable OSINT workflow:
 7. **Attribution assessment:** Evaluate confidence and distinguish association from verified identity.
 8. **Reporting:** Document findings, limitations, and recommended next steps.
 
+## Evidence Relationship Map
+
+The diagram illustrates how the three fictional profiles, portfolio, contributor page, event announcement, and employment directory relate to one another.
+
+[**View the Evidence Relationship Map →**](diagrams/attribution-map.md)
+
+The map distinguishes published associations from verified account ownership and identifies limitations affecting the evidentiary value of individual sources.
+
 ## Key Skills Demonstrated
 
 - Open-source intelligence research methodology
@@ -48,15 +69,19 @@ The investigation follows a repeatable OSINT workflow:
 
 ## Project Structure
 
-| File | Description |
-|---|---|
-| `case-overview.md` | Case background, objectives, scope, and source descriptions |
-| `methodology.md` | Investigative workflow and analytical methodology |
-| `evidence-register.csv` | Structured evidence inventory and assessments |
-| `source-assessment.md` | Source reliability, credibility, provenance, and independence |
-| `attribution-analysis.md` | Competing hypotheses, evidence weighting, and attribution judgment |
-| `final-report.md` | Consolidated investigative findings and conclusion |
-| `limitations-and-ethics.md` | Collection boundaries, ethical considerations, and limitations |
+```text
+social-media-osint-case-study/
+├── README.md
+├── case-overview.md
+├── methodology.md
+├── evidence-register.csv
+├── source-assessment.md
+├── attribution-analysis.md
+├── final-report.md
+├── limitations-and-ethics.md
+└── diagrams/
+    └── attribution-map.md
+```
 
 ## Principal Finding
 
