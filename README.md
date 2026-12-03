@@ -1,72 +1,87 @@
-# Social Media OSINT & Digital Footprint Investigation
+# Social Media Intelligence & OSINT Case Study
 
-**Independent Training Project | Fictional Case Study**
+**Independent OSINT Training Project | Fictional Case Study**
 
 ## Overview
 
-This project demonstrates a structured Open-Source Intelligence (OSINT) investigation involving the assessment of three fictional social-media profiles potentially associated with the same individual.
+This project demonstrates a structured open-source intelligence (OSINT) workflow for evaluating publicly presented social-media profiles, assessing source reliability, documenting digital evidence, and analyzing potential cross-platform associations.
 
-The investigation examines public-profile information, cross-platform references, portfolio links, company-published information, and third-party publications to evaluate account associations and a historical employment claim.
+Using a fictional subject and simulated public-source materials, the investigation evaluates whether three online profiles can reasonably be associated with the same individual and whether a historical employment claim can be corroborated.
 
-The objective is to demonstrate a defensible investigative methodology—not simply reach an attribution conclusion.
+The project emphasizes evidence-based reasoning, source independence, attribution confidence, and responsible investigative practices.
 
 ## Investigative Objectives
 
-- Assess whether three social-media profiles are associated with the same individual.
-- Evaluate the reliability, provenance, and independence of available sources.
-- Identify and document cross-platform account connections.
-- Corroborate a historical employment claim using a separate source.
-- Develop competing hypotheses and evaluate alternative explanations.
-- Produce an evidence-based report with confidence assessments and limitations.
+- Assess potential relationships among three fictional social-media profiles.
+- Identify and evaluate cross-platform references and shared digital identifiers.
+- Assess source provenance, reliability, credibility, and independence.
+- Corroborate a historical employment claim using a separate fictional company-published source.
+- Develop competing attribution hypotheses.
+- Document evidence gaps, analytical limitations, and confidence assessments.
+- Produce a structured investigative report with a defensible conclusion.
 
 ## Methodology
 
-The investigation follows a structured workflow:
+The investigation follows a repeatable OSINT workflow:
 
-1. Define the investigative scope and objectives.
-2. Identify and document available sources.
-3. Record relevant observations in an evidence register.
-4. Evaluate source reliability, provenance, and independence.
-5. Compare identifiers and cross-platform references.
-6. Develop and test competing attribution hypotheses.
-7. Assess confidence, limitations, and unresolved questions.
-8. Prepare a written investigative report.
+1. **Scope definition:** Establish the investigative objective and collection boundaries.
+2. **Source identification:** Identify the supplied public-facing profiles and related publications.
+3. **Evidence documentation:** Record observations, relevance, and limitations in an evidence register.
+4. **Source assessment:** Evaluate provenance, reliability, credibility, and source dependency.
+5. **Cross-platform analysis:** Examine shared portfolio references and other potential associations.
+6. **Hypothesis testing:** Compare competing explanations for the observed relationships.
+7. **Attribution assessment:** Evaluate confidence and distinguish association from verified identity.
+8. **Reporting:** Document findings, limitations, and recommended next steps.
 
-## Key Investigative Concepts
+## Key Skills Demonstrated
 
-- Open-Source Intelligence (OSINT)
-- Social-media research
-- Digital footprint analysis
+- Open-source intelligence research methodology
+- Social-media and digital-footprint analysis
 - Cross-platform account association
 - Source evaluation and corroboration
-- Evidence documentation
-- Attribution analysis
-- Investigative reporting
+- Evidence documentation and organization
+- Source independence and dependency analysis
+- Competing-hypothesis development
+- Identity-attribution assessment
+- Analytical writing and investigative reporting
+- Ethical collection and privacy-aware reporting
 
-## Final Assessment
-
-The simulated evidence establishes a strong association between two profiles through a shared photography portfolio. A company-published directory separately supports a historical employment listing.
-
-A third profile is associated with the same portfolio through a third-party contributor page. However, the publisher's policy indicates that contributor information may be self-submitted and is not independently authenticated.
-
-Consequently, the evidence does not conclusively establish that all three profiles are controlled by the same individual.
-
-## Repository Contents
+## Project Structure
 
 | File | Description |
 |---|---|
-| `case-overview.md` | Scenario, objectives, and investigative scope |
-| `methodology.md` | Research workflow and analytical methodology |
-| `evidence-register.csv` | Structured evidence log |
-| `source-assessment.md` | Source reliability and independence analysis |
-| `attribution-analysis.md` | Competing hypotheses and account associations |
-| `final-report.md` | Final investigative findings |
-| `limitations-and-ethics.md` | Ethical considerations and investigative limitations |
+| `case-overview.md` | Case background, objectives, scope, and source descriptions |
+| `methodology.md` | Investigative workflow and analytical methodology |
+| `evidence-register.csv` | Structured evidence inventory and assessments |
+| `source-assessment.md` | Source reliability, credibility, provenance, and independence |
+| `attribution-analysis.md` | Competing hypotheses, evidence weighting, and attribution judgment |
+| `final-report.md` | Consolidated investigative findings and conclusion |
+| `limitations-and-ethics.md` | Collection boundaries, ethical considerations, and limitations |
 
-## Important Disclaimer
+## Principal Finding
 
-This is a fictional training exercise. All names, individuals, accounts, organizations, websites, URLs, and evidence are synthetic.
+The evidence establishes a strong online association between two of the fictional profiles through reciprocal references to a shared photography portfolio.
 
-No real individuals or social-media accounts were investigated. No real client work is represented.
+A separate fictional company-published directory corroborates a historical employment listing for a person with the subject's name and stated role.
 
-The project is intended solely to demonstrate OSINT research methodology, analytical reasoning, evidence management, and investigative reporting.
+The third profile is publicly associated with the portfolio through a contributor page, but the publisher's submission process does not independently authenticate account ownership.
+
+**Final assessment:** The evidence supports an association among the three online profiles but does not establish that all three are controlled by the same individual. Common ownership remains inconclusive.
+
+## Tools and Materials
+
+This exercise uses simulated source materials and a structured evidence register. It does not claim the use of commercial investigative platforms, specialized social-media intelligence tools, or proprietary databases.
+
+The project is designed to demonstrate investigative reasoning and documentation rather than tool-specific proficiency.
+
+## Ethics and Limitations
+
+This is an independently developed fictional training exercise.
+
+All individuals, accounts, organizations, publications, and evidence are simulated. No real person or organization was investigated.
+
+No private accounts were accessed, no authentication controls were bypassed, and no real-world identity attribution was attempted.
+
+## Disclaimer
+
+This repository is a portfolio demonstration of OSINT methodology, source evaluation, evidence management, and analytical reporting. It does not represent paid investigative work, professional client work, or verified real-world findings.
